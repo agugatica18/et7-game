@@ -1,0 +1,6 @@
+{
+  "name": "Escuela ET7 — RPG 2D",
+  "description": "Videojuego RPG 2D Top-Down pixel art explorable de la Escuela Técnica ET7 con mapa interactivo y sprite sheet del protagonista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
